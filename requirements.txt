@@ -1,0 +1,5 @@
+requests==2.32.3
+markdownify==0.12.1
+python-dotenv==1.0.1
+markdown==3.4.1
+reportlab==5.0.0
